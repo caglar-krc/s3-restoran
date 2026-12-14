@@ -1,5 +1,5 @@
 
-**Proje Hakkında**
+**PROJE HAKKINDA**
 
 Restoran tanıtım sitesi tasarımı. Restoranın menü, hakkımızda, galeri ve iletişim bölümlerini içeren bir web sayfası oluşturdum.
 HTML ve CSS kullanarak sayfa yapısı ve görsel düzen üzerinde çalıştım.
