@@ -1,3 +1,12 @@
+
+**Proje Hakkında**
+
+Restoran tanıtım sitesi tasarımı. Restoranın menü, hakkımızda, galeri ve iletişim bölümlerini içeren bir web sayfası oluşturdum.
+HTML ve CSS kullanarak sayfa yapısı ve görsel düzen üzerinde çalıştım.
+
+
+
+
 # HTML ve CSS: Nefis Lezzet Restoranı
 
 Yeni işindeki oryantasyon programın güzel gidiyor. Seninle aynı anda işe başlayan arkadaşın, kendisine verilen bir projede bazı yerlerde takılmış. Senden yardım istedi. Beraber yarım kalmış projeyi tamamlayacaksınız.
